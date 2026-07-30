@@ -1,0 +1,9 @@
+{
+  "name": "FLURE",
+  "description": "Platform interaksi sosial anonim untuk pengguna 18 tahun ke atas. Dikembangkan oleh Rizky Mahreza.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
